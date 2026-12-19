@@ -1,0 +1,14 @@
+name = "nonnested"
+version = "0.1.0"
+defaultTargets = ["Nonnested", "NonnestedEven"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Nonnested"
+
+[[lean_lib]]
+name = "NonnestedEven"
