@@ -1,6 +1,6 @@
 name = "nonnested"
-version = "0.1.0"
-defaultTargets = ["Nonnested", "NonnestedEven"]
+version = "1.1.0"
+defaultTargets = ["Nonnested", "NonnestedEven", "NonnestedGeneral"]
 
 [[require]]
 name = "mathlib"
@@ -12,3 +12,6 @@ name = "Nonnested"
 
 [[lean_lib]]
 name = "NonnestedEven"
+
+[[lean_lib]]
+name = "NonnestedGeneral"

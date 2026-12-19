@@ -77,5 +77,7 @@ if __name__ == "__main__":
     cases = [(3, 3), (3, 5), (3, 7), (4, 5), (5, 5), (3, 9), (6, 7), (3, 4), (3, 6), (4, 6), (3, 10)]
     if len(sys.argv) == 3:
         cases = [(int(sys.argv[1]), int(sys.argv[2]))]
+        if cases[0][0] < 3 or cases[0][1] < 3:
+            sys.exit("use r >= 3 and n >= 3")
     results = [check(r, n) for r, n in cases]
     sys.exit(0 if all(results) else 1)
