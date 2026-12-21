@@ -1,0 +1,18 @@
+20/12 22:08:32 [0s] ca (3, 5, 20) {'r': 3, 'n': 5, 'm': 20, 'solver': 'glucose42', 'mode': 'san', 'order': 'giua', 'sym': 'mau+dao', 'k': 20000, 'lap': 500, 'pha': 40, 'nhip': 600} pid 5832
+20/12 22:08:32 [0s] so bien 1190 menh de khung 2960
+20/12 22:08:32 [0s] so ghep khong long (quet dinh) 7759752 | cong thuc C(m,2n)*Catalan(n) 7759752 | khop
+20/12 22:09:15 [44s] da nap san 23279256 menh de ghep, RSS 1403
+20/12 22:18:32 [601s] tien do: con chay, CPU 437s, RSS 1412 MB
+20/12 22:28:32 [1201s] tien do: con chay, CPU 923s, RSS 1453 MB
+20/12 22:38:33 [1801s] tien do: con chay, CPU 1325s, RSS 1498 MB
+20/12 22:48:33 [2401s] tien do: con chay, CPU 1912s, RSS 1520 MB
+20/12 22:58:34 [3002s] tien do: con chay, CPU 2505s, RSS 1551 MB
+20/12 23:08:34 [3602s] tien do: con chay, CPU 3097s, RSS 1566 MB
+20/12 23:18:34 [4202s] tien do: con chay, CPU 3692s, RSS 1575 MB
+20/12 23:28:35 [4803s] tien do: con chay, CPU 4286s, RSS 1556 MB
+20/12 23:38:35 [5403s] tien do: con chay, CPU 4880s, RSS 1540 MB
+20/12 23:48:35 [6003s] tien do: con chay, CPU 5475s, RSS 1543 MB
+20/12 23:51:25 [6173s] tien do: {'restarts': 159, 'conflicts': 1013405, 'decisions': 1184230, 'propagations': 106120142} CPU 5644s
+20/12 23:58:35 [6604s] tien do: con chay, CPU 6071s, RSS 1546 MB
+20/12 23:59:18 [6646s] so lieu cuoi {'vong': 1, 'md': 23282216, 'buoc': 'xong'} giai 6602.8s tach 0.0s RSS 1579 MB
+20/12 23:59:18 [6646s] KET QUA (3, 5, 20) KHONG co cach to tot (UNSAT)

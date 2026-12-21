@@ -8,12 +8,14 @@ The new term is positive for all r, n ≥ 3. For r = 2 it is 0 and the bound is 
 
 *Version 2.0 (December 2026) replaces the three separate bounds (a), (b), (c) of version 1.1 by this one, which is never weaker and has one short proof. Version 1.1 is still correct, only weaker, and stays available under its tag.*
 
+*Updated 21 December 2026: R(3, 5) = 20 added; the theorem and its proof are unchanged.*
+
 **Status, please read first**
 - Found and proved by AI agents (Claude models) run by ATK. **Not peer reviewed**; no human has checked the mathematics. ATK is not affiliated with Anthropic.
 - The proof is checked by Lean 4 + Mathlib (no `sorry`, standard axioms only) and the colorings are tested separately with a SAT solver for small (r, n).
 - We did **not** refute the conjecture first: P. M. M. de Castro did, for all r, n ≥ 3, with a gap of at least 1 [1]. This note answers part of a question in Section 5 of [1]: *"how large the difference from the ordinary threshold can be"*.
 - We found no earlier linear bound by others (searched 19 and 20 Dec 2026: arXiv, hexagonmath.org, GitHub). That is "not found", not "certainly new". Corrections are welcome.
-- We do not know whether the bound is sharp. A computer check shows that it is for (r, n) = (3, 3), (3, 4), (4, 3) and (5, 3) (see below), but in these cases it only equals the bound T + 1 of [1]. We solved no case where the new bound is larger than T + 1.
+- We do not know whether the bound is sharp. A computer check shows that it is for (r, n) = (3, 3), (3, 4), (3, 5), (4, 3) and (5, 3) (see below). Only in the case (3, 5) is it larger than the bound T + 1 of [1]: there T = 18 and R(3, 5) = 20. In the other four cases it equals T + 1.
 
 ## Definitions
 
@@ -104,7 +106,7 @@ python exact_small.py       # exact values, a few seconds
 
 For other cases pass r and n, for example `python verify_sat.py 3 9`. For each (r, n) it must report that no color has a nonnested matching with n edges and every color has one with n−1 edges.
 
-`exact_small.py` lists every nonnested matching with n edges and asks whether any coloring at all avoids them. It answers no for (r, n, m) = (3, 3, 11), (3, 4, 15), (4, 3, 13) and (5, 3, 15). Together with the lower bound this gives R(3, 3) = 11, R(3, 4) = 15, R(4, 3) = 13 and R(5, 3) = 15. The case (5, 3, 15) is not in the default run; start it with `python exact_small.py 5 3 15` (about 20 minutes). We rely on the solver here; no separate proof certificate is included. The first cases where our bound exceeds T + 1 are (3, 5) and (4, 4); there the solver gave no answer in 90 minutes each.
+`exact_small.py` lists every nonnested matching with n edges and asks whether any coloring at all avoids them. It answers no for (r, n, m) = (3, 3, 11), (3, 4, 15), (3, 5, 20), (4, 3, 13) and (5, 3, 15). Together with the lower bound this gives R(3, 3) = 11, R(3, 4) = 15, R(3, 5) = 20, R(4, 3) = 13 and R(5, 3) = 15. Two cases are not in the default run: `python exact_small.py 5 3 15` (about 20 minutes) and `python exact_small.py 3 5 20` (about 3.2 hours). For (3, 5, 20) a second, separately written program with another solver (Glucose 4.2), another symmetry breaking and another way of listing the matchings gave the same answer in about 1.8 hours; that program is in `second_check/`. We rely on the solvers here; no separate proof certificate is included. For (4, 4), where our bound is 19, the solver gave no answer in about eight hours.
 
 ## How it was found
 
